@@ -1,0 +1,9 @@
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local data (can be re-created with the download script)
+data/
+*.duckdb
+*.duckdb.wal
